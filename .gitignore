@@ -1,0 +1,15 @@
+
+# Private Projektdokumentation
+docs/PROJECT_STATE.md
+
+# Lokale Entwicklungsdateien
+*.iml
+PySmartIndent_Tree.txt
+
+# Build-Ausgaben
+build/
+native/build/
+
+# Python-Artefakte
+__pycache__/
+*.pyc
